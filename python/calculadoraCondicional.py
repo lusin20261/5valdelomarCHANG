@@ -19,6 +19,22 @@ while True:
     num2 = int(num2)
     print("El resultaado de la suma es:", num1 + num2)
 
-  elif opcion == "2"
-  
+  elif opcion=="2":
+    num1 = input_("Ingresa el primer número: ")
+    num1 = int  (num1)
+    num2 = input ("Ingresa el segundo número: ")
+    num2 = int (num2)
+    print ("El resultado de la resta es:" , num1-num2)
 
+  elif opcion == "3":  
+    print("¡Gracias pro usar la calculadora¡")
+    break
+
+  else:
+    print("Opción incorrecta.Intenta nuevamente. ")
+
+   # Aqúi podemos agregra más operaciones, como multiplicación y división.
+
+print("======================")
+print("   ¡HASTA PRONTO¡     ")
+print("======================")
